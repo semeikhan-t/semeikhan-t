@@ -16,6 +16,7 @@ Hey! I'm a Software Engineering student passionate about building reliable, scal
 
 I focus on **Fullstack development** — writing clean production-grade code and creating robust infrastructure that just works.
 
+![Codewars Badge](https://www.codewars.com/users/Semeikhan/badges/large)
 ---
 
 ### Technologies & Tools
@@ -55,11 +56,6 @@ I focus on **Fullstack development** — writing clean production-grade code and
 ---
 
 ### GitHub Stats
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats-semeikhan.vercel.app/api?username=semeikhan-t&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats-semeikhan.vercel.app/api/top-langs/?username=semeikhan-t&layout=compact&theme=tokyonight&hide_border=true&count_private=true" alt="Top Languages" />
-</p>
 
 <p align="center">
   <img height="180" src="https://streak-stats.demolab.com/?user=semeikhan-t&theme=tokyonight&hide_border=true&date=20260731" alt="GitHub Streak" />
