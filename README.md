@@ -6,6 +6,7 @@
 
 <p align="center">
   <strong>Fullstack enthusiast | Software & AI Engineering student</strong>
+  ![Codewars Badge](https://www.codewars.com/users/Semeikhan/badges/large)
 </p>
 
 ---
@@ -16,7 +17,6 @@ Hey! I'm a Software Engineering student passionate about building reliable, scal
 
 I focus on **Fullstack development** — writing clean production-grade code and creating robust infrastructure that just works.
 
-![Codewars Badge](https://www.codewars.com/users/Semeikhan/badges/large)
 ---
 
 ### Technologies & Tools
