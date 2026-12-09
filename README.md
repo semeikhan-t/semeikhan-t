@@ -19,7 +19,7 @@
 
 Hey! I'm a Software Engineering student passionate about building reliable, scalable applications and automating development processes.
 
-I focus on **Fullstack development** — writing clean production-grade code and creating robust infrastructure that just works.
+I focus on **Backend development** — writing clean production-grade code and creating robust infrastructure that just works.
 
 ---
 
@@ -30,14 +30,6 @@ I focus on **Fullstack development** — writing clean production-grade code and
 <p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=django,nodejs,express,fastapi,py,cpp,java,postgres,mysql&theme=dark" alt="Backend skills" />
-  </a>
-</p>
-
-**Frontend**
-
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind&theme=dark" alt="Frontend skills" />
   </a>
 </p>
 
