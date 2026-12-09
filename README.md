@@ -6,7 +6,11 @@
 
 <p align="center">
   <strong>Fullstack enthusiast | Software & AI Engineering student</strong>
-  ![Codewars Badge](https://www.codewars.com/users/Semeikhan/badges/large)
+</p>
+<p align="center">
+  <a href="https://www.codewars.com/users/Semeikhan">
+    <img src="https://www.codewars.com/users/Semeikhan/badges/large" alt="Codewars Badge" />
+  </a>
 </p>
 
 ---
